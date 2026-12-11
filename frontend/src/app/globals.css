@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --lf-bg: #f6f9f7;
+  --lf-surface: #ffffff;
+  --lf-accent: #059669;
+  --lf-accent-dark: #064e3b;
+}
+
+body {
+  background-color: var(--lf-bg);
+  color: #0f172a;
+}
